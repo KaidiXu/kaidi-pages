@@ -160,7 +160,7 @@
   month: 9
   text: Congratulations! Our team Alpha-beta-crown won the International Verification
     of Neural Networks Competition (VNN-COMP 2021) with the highest total score. (official
-    website, certificate, source code and competition report)
+    website, certificate, source code, and competition report)
   links:
   - label: official website
     url: https://sites.google.com/view/vnn2021
@@ -214,14 +214,14 @@
 - year: 2019
   month: 10
   text: I received the student travel award by NeurIPS 2019 and will present my paper.
-    See you at Vancouver!
+    See you in Vancouver!
 - year: 2019
   month: 9
   text: One paper was accepted by NeurIPS 2019.
 - year: 2019
   month: 8
   text: I received the student travel award by ICCV 2019 and will present my two papers.
-    See you at Seoul!
+    See you in Seoul!
 - year: 2019
   month: 7
   text: Two papers were accepted by ICCV 2019.
@@ -231,7 +231,7 @@
 - year: 2019
   month: 5
   text: I received the student travel award by ICLR 2019 and will present my paper.
-    See you at New Orleans!
+    See you in New Orleans!
 - year: 2018
   month: 12
   text: One paper was accepted by ICLR 2019.
