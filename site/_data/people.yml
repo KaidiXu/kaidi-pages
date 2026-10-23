@@ -1,6 +1,12 @@
 current_members:
   - title: PhD Students
     members:
+      - name: Liyan Yang
+        role: PhD Student
+        joined: 2026
+        interests: Large language model post-training and personalized preference alignment.
+        photo: assets/liyan-yang.jpg
+        homepage: https://alice-yyt.github.io/liyan.github.io/
       - name: Tianshuo Wei
         role: PhD Student
         joined: 2026
